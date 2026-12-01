@@ -104,7 +104,7 @@
         "name": "laravel-uptime-monitor",
         "description": "<p>A powerful and easy to configure uptime and ssl monitor.<\/p>",
         "url": "https:\/\/github.com\/spatie\/laravel-uptime-monitor",
-        "documentation_url": "https:\/\/docs.spatie.be\/laravel-uptime-monitor",
+        "documentation_url": "https:\/\/spatie.be\/docs\/laravel-uptime-monitor",
         "blogpost_url": "https:\/\/murze.be\/2016\/11\/an-uptime-and-ssl-certificate-monitor-written-in-php\/",
         "download_count": 7576,
         "type": "laravel"
@@ -134,7 +134,7 @@
         "name": "laravel-tags",
         "description": "<p>A powerful tagging package. Batteries included.<\/p>",
         "url": "https:\/\/github.com\/spatie\/laravel-tags",
-        "documentation_url": "https:\/\/docs.spatie.be\/laravel-tags\/v1\/introduction",
+        "documentation_url": "https:\/\/spatie.be\/docs\/laravel-tags\/v1\/introduction",
         "blogpost_url": "https:\/\/murze.be\/2016\/10\/laravel-tags\/",
         "download_count": 40180,
         "type": "laravel"
@@ -234,7 +234,7 @@
         "name": "laravel-slack-slash-command",
         "description": "<p>Make a Laravel app respond to a slash command from Slack.<\/p>",
         "url": "https:\/\/github.com\/spatie\/laravel-slack-slash-command",
-        "documentation_url": "https:\/\/docs.spatie.be\/laravel-slack-slash-command",
+        "documentation_url": "https:\/\/spatie.be\/docs\/laravel-slack-slash-command",
         "blogpost_url": "https:\/\/murze.be\/2016\/07\/building-a-slack-bot-with-laravel\/",
         "download_count": 11729,
         "type": "laravel"
@@ -334,7 +334,7 @@
         "name": "laravel-menu",
         "description": "<p>Html menu generator for Laravel.<\/p>",
         "url": "https:\/\/github.com\/spatie\/laravel-menu",
-        "documentation_url": "http:\/\/docs.spatie.be\/menu",
+        "documentation_url": "https:\/\/spatie.be\/docs\/menu",
         "blogpost_url": "https:\/\/murze.be\/2016\/03\/a-modern-package-to-generate-menus\/",
         "download_count": 43036,
         "type": "laravel"
@@ -344,7 +344,7 @@
         "name": "menu",
         "description": "<p>Html menu generator.<\/p>",
         "url": "https:\/\/github.com\/spatie\/menu",
-        "documentation_url": "http:\/\/docs.spatie.be\/menu",
+        "documentation_url": "https:\/\/spatie.be\/docs\/menu",
         "blogpost_url": "https:\/\/murze.be\/2016\/03\/a-modern-package-to-generate-menus\/",
         "download_count": 47606,
         "type": "php"
@@ -564,7 +564,7 @@
         "name": "laravel-backup",
         "description": "<p>Backup your application and database to any filesystem you like.<\/p>",
         "url": "https:\/\/github.com\/spatie\/laravel-backup",
-        "documentation_url": "https:\/\/docs.spatie.be\/laravel-backup",
+        "documentation_url": "https:\/\/spatie.be\/docs\/laravel-backup",
         "blogpost_url": "https:\/\/murze.be\/2016\/09\/taking-care-of-backups-with-laravel\/",
         "download_count": 660714,
         "type": "laravel"
@@ -574,7 +574,7 @@
         "name": "laravel-medialibrary",
         "description": "<p>Associate files with Eloquent models. Additionally the package can create image\n                    manipulations on images and pdfs that have been added in the medialibrary.<\/p>",
         "url": "https:\/\/github.com\/spatie\/laravel-medialibrary",
-        "documentation_url": "https:\/\/docs.spatie.be\/laravel-medialibrary",
+        "documentation_url": "https:\/\/spatie.be\/docs\/laravel-medialibrary",
         "blogpost_url": null,
         "download_count": 351429,
         "type": "laravel"
@@ -684,7 +684,7 @@
         "name": "laravel-activitylog",
         "description": "<p>Log the activities of your users.<\/p>",
         "url": "https:\/\/github.com\/spatie\/laravel-activitylog",
-        "documentation_url": "http:\/\/docs.spatie.be\/laravel-activitylog",
+        "documentation_url": "https:\/\/spatie.be\/docs\/laravel-activitylog",
         "blogpost_url": "https:\/\/murze.be\/2016\/06\/package-log-activity-laravel-app\/",
         "download_count": 277109,
         "type": "laravel"
@@ -774,7 +774,7 @@
         "name": "image",
         "description": "<p>Manipulate images with an expressive API<\/p>",
         "url": "https:\/\/github.com\/spatie\/image",
-        "documentation_url": "https:\/\/docs.spatie.be\/image\/v1\/introduction",
+        "documentation_url": "https:\/\/spatie.be\/docs\/image\/v1\/introduction",
         "blogpost_url": "https:\/\/murze.be\/2017\/02\/package-easily-manipulate-images-php\/",
         "download_count": 161397,
         "type": "php"
@@ -834,7 +834,7 @@
         "name": "laravel-html",
         "description": "<p>Painless html generation.<\/p>",
         "url": "https:\/\/github.com\/spatie\/laravel-html",
-        "documentation_url": "https:\/\/docs.spatie.be\/laravel-html\/v1\/introduction",
+        "documentation_url": "https:\/\/spatie.be\/docs\/laravel-html\/v1\/introduction",
         "blogpost_url": "https:\/\/murze.be\/2017\/04\/conversation-laravel-html\/",
         "download_count": 15215,
         "type": "laravel"
